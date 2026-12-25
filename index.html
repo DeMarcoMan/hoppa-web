@@ -20,8 +20,12 @@
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Powered by DeMarcoMan">
 
-  <!-- 👇 fix viewport to cover notch and bottom -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!--
+    Don't add viewport-fit=cover: since Flutter 3.50 it makes the app draw behind
+    the notch, and the insets iOS reports for that are unreliable in home-screen
+    apps (app bar twice as high after rotating, or hidden by the status bar).
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- 👇 theme color to match your app -->
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#E8F5E9">
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121A13">
@@ -44,6 +48,9 @@
     background-color: #E8F5E9;
     margin: 0;
     padding: 0;
+    }
+    @media (prefers-color-scheme: dark) {
+      html, body { background-color: #121A13; }
     }
   </style>
 
