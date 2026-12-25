@@ -1,12 +1,12 @@
 {
-    "name": "hoppa",
-    "short_name": "hoppa",
+    "name": "Hoppa",
+    "short_name": "Hoppa",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "Powered by Marco",
-    "orientation": "portrait-primary",
+    "background_color": "#E8F5E9",
+    "theme_color": "#E8F5E9",
+    "description": "Powered by DeMarcoMan",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {
